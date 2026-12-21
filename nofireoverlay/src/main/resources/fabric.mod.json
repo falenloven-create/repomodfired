@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "nofireoverlay",
+  "version": "${version}",
+  "name": "No Fire Overlay",
+  "description": "Hides the fire overlay on screen in first person only.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "client",
+  "mixins": ["nofireoverlay.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
